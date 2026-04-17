@@ -1,0 +1,114 @@
+body {
+    background: #e4e4e4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+
+}
+
+
+.card {
+    width: 150mm;
+    height: 90mm;
+    background: #ffffff;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+
+.top-bar,
+.bottom-bar {
+    height: 8px;
+    background: #111111;
+
+}
+
+
+.content {
+    flex: 1;
+    clip-path: polygon(25% 25%, 75% 25%, 35.13% 35.13%, 25% 75%);
+    background-color: #000000;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -25%;
+    left: -25%;
+    z-index: 1;
+
+}
+
+.panel {
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 40px;
+    padding-bottom: 30px;
+}
+
+.left {
+    z-index: 2;
+}
+
+.left h1 {
+    margin: 0;
+    font-size: 38px;
+    letter-spacing: 4px;
+    /* color: #111111; */
+    color: #333333;
+}
+
+.accent-line {
+    width: 70px;
+    height: 4px;
+    background: #6B8E23;
+    margin: 15px 0;
+}
+
+.left p {
+    font-size: 16px;
+    color: #4F6F1E;
+    font-weight: 500;
+}
+
+
+.right {
+    text-align: right;
+}
+
+.right h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #111111;
+}
+
+.position {
+    margin: 5px 0 15px;
+    font-size: 15px;
+    color: #6B8E23;
+    font-weight: 600;
+}
+
+.contact span {
+    display: block;
+    font-size: 14px;
+    color: #333333;
+    margin-bottom: 6px;
+}
+
+
+@media print {
+    body {
+        background: none;
+    }
+
+    .card {
+        box-shadow: none;
+    }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ginder Business Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div data-js-card class="card" id="card">
+
+        <div class="top-bar"></div>
+
+
+
+        <div class="panel">
+            <div class="content"></div>
+            <div class="left">
+                <h1>GINDER</h1>
+                <div class="accent-line"></div>
+                <p>Professional Business Solutions</p>
+            </div>
+
+            <div class="right">
+                <h2>Ime Prezime</h2>
+                <p class="position">Direktor</p>
+
+                <div class="contact">
+                    <span>+381 64 123 4567</span>
+                    <span>email@ginder.rs</span>
+                    <span>www.ginder.rs</span>
+                    <span>Beograd, Srbija</span>
+                    <span>Beograd, Srbija</span><span>Beograd, Srbija</span><span>Beograd, Srbija</span><span>Beograd,
+                        Srbija</span><span>Beograd, Srbija</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-bar"></div>
+
+    </div>
+
+    <script>
+        const card = document.getElementById('card')
+        let audio = new Audio('Marko Jack Punisher.mp3');
+
+
+        card.addEventListener('click', () => {
+            audio.play();
+        })
+    </script>
+</body>
+
+</html>
